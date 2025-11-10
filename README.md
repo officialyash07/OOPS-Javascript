@@ -443,10 +443,6 @@ class Person {}
 ```
 
 ```js
-class
-```
-
-```js
 class Person {
     constructor(firstName, birthyear) {
         this.firstName = firstName;
